@@ -1,0 +1,8 @@
+feedparser>=6.0.11
+requests>=2.32.0
+anthropic>=0.40.0
+python-telegram-bot>=20.7
+schedule>=1.2.2
+python-dotenv>=1.0.1
+rich>=13.7.0
+twscrape>=0.14.0
